@@ -1,7 +1,7 @@
 # PPCYI_T1_VJ_1492_24_368
 Proyectos 1 Vuelos 
 
-                                                  Diagrama de clases
+                                     Diagrama de clases
 ![DIAGRAMA DE CLASE JPEG](https://github.com/user-attachments/assets/3791ae3a-6969-4b45-af82-34c763e4e400)
 
 Link video de youtube: https://youtu.be/5W8jQolzwCE
